@@ -28,6 +28,7 @@ There is nothing to configure. The app looks for the server on the computer that
 
 - Check that you ran `npm run dev`. `npm start` runs only Expo, without the server.
 - Check that nothing else is using port 8080.
+- If you have a `.env` file, check that its address is still your computer's. It changes when the network does. Remove the line and the app finds the server by itself.
 - Set the address yourself: copy `.env.example` to `.env`, put in your computer's address, and restart. The server prints the addresses it can be reached on when it starts.
 - Expo's tunnel mode doesn't cover the mock server, so the phone needs to be on the same network.
 
@@ -106,7 +107,7 @@ flowchart LR
 - Subscribe only to the stocks on screen. Sending all 12 is fine, but thousands would not be.
 - Add sign-in, and keep the watchlist on the server so it follows the user to other devices.
 - Respect market hours, time zones and currencies.
-- Add end-to-end tests on both platforms. The app has been tried on an iPhone and in a browser, but not on Android.
+- Add end-to-end tests on both platforms. The app has been tried by hand on an iPhone, on an Android phone and in a browser, and no test runs it from start to finish.
 
 ## How AI was used
 
@@ -121,4 +122,4 @@ The main code rules are enforced by ESLint, so they hold no matter who writes th
 
 **Logos:** from Wikimedia Commons. [`mock-server/logos/README.md`](mock-server/logos/README.md) lists the source and licence of each one. They are trademarks of their owners, used only to identify each company.
 
-**Tools:** Claude Code in the Claude desktop app, Claude Design for comparing two design options, WebStorm, and Expo Go on an iPhone.
+**Tools:** Claude Code in the Claude desktop app, Claude Design for comparing two design options, WebStorm, and Expo Go on an iPhone and an Android phone.

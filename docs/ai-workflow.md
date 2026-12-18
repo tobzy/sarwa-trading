@@ -376,3 +376,27 @@ The agent's first version of the second fix only returned to the latest price fr
 - The running mock server restarted by itself and still answers on port 8080, with 400 for a bad range and 404 for an unknown symbol.
 - In a browser: the list shows 12 stocks with moving prices, and a stock page loads its chart and details, with no errors.
 - Not checked: on a phone.
+
+### Step 15: On GitHub
+
+**Prompts:** "commit this and put it on GitHub." Then "Make it public", and "change the app name to Sarwa Trading. I'm trying to test now, restarted the dev server and it doesn't show the prices, 'Can't reach the price server'."
+
+**Decisions:**
+
+| Decision | Reason |
+|---|---|
+| One commit on top of Expo's template commit | The app was built in one long session without commits. The steps are recorded in this file, not rebuilt afterwards as a made-up history. |
+| The repository was created private, and made public when asked | Making code public can't be fully undone, and the first prompt didn't say which |
+| The app's name is "Sarwa Trading" | Expo Go shows the name while the app loads, and it read `sarwa-trading` |
+| No hosted demo | Expo's hosting can't run the mock server, so a live link needs two hosted services that could fail during a review. Two commands in the README and a recording cover it. |
+
+**Found while testing:** after a restart, the app showed "Can't reach the price server". The mock server was running. The computer's address on the network had changed, and a local `.env` file still held the old one. That line is now switched off, because without it the app finds the server by itself, as it does in a fresh copy. The README and `.env.example` now say that an address in `.env` goes out of date.
+
+**Checked:**
+
+- Before committing: no `.env`, no secrets and no paths from the developer's computer among the files.
+- The GitHub workflow passed on its first run: lint, typecheck and the 113 tests, on GitHub's Linux machine, in 1 minute 18 seconds. Step 13 listed this as not checked.
+- The repository page, the README and a screenshot open without signing in.
+- With the old address switched off: in a browser, the list goes live and a stock page loads its chart and details.
+- On an Android phone, by the developer in Expo Go: "App works fine there." The README no longer says Android is untested.
+- Not checked: the new name on a phone.
