@@ -1,0 +1,55 @@
+export const colorTokens = {
+  screenBackground: '#F8FAF9',
+  cardBackground: '#FFFFFF',
+  brandPrimary: '#09321F',
+  textOnBrandPrimary: '#FFFFFF',
+  textOnBrandSecondary: '#B5CCBF',
+  textPrimary: '#111111',
+  textSecondary: '#666C69',
+  divider: '#ECEEED',
+  priceUp: '#17804A',
+  priceDown: '#C93A3A',
+  priceUpFlash: 'rgba(23, 128, 74, 0.14)',
+  priceDownFlash: 'rgba(201, 58, 58, 0.14)',
+  priceUpOnBrand: '#86DBA8',
+  priceDownOnBrand: '#FFA39B',
+  priceUpBadgeBackground: '#E3F2E9',
+  priceUpBadgeText: '#116539',
+  priceDownBadgeBackground: '#FBE9E9',
+  priceDownBadgeText: '#A82B2B',
+  watchlistStar: '#B7791F',
+  watchlistStarOnBrand: '#F2C063',
+  stockIconBackground: '#E6EFEA',
+  stockIconBackgroundOnBrand: '#1D4A34',
+  chartLine: '#2E8B57',
+  chartFillTop: 'rgba(46, 139, 87, 0.24)',
+  chartFillBottom: 'rgba(46, 139, 87, 0)',
+  chartLineOnBrand: '#7FD6A0',
+  chartGuideOnBrand: 'rgba(255, 255, 255, 0.55)',
+  chartTrackOnBrand: '#1D4A34',
+} as const;
+
+export const spacingTokens = {
+  tiny: 2,
+  extraSmall: 4,
+  small: 8,
+  medium: 12,
+  large: 16,
+  extraLarge: 24,
+} as const;
+
+export const radiusTokens = { sheet: 24, card: 16, pill: 999, row: 12, small: 6 } as const;
+
+export const typographyTokens = {
+  balanceValue: { fontSize: 36, fontWeight: '700' },
+  headerTitle: { fontSize: 30, fontWeight: '700' },
+  priceValue: { fontSize: 16, fontWeight: '600' },
+  rowTitle: { fontSize: 15, fontWeight: '600' },
+  cardTitle: { fontSize: 13, fontWeight: '600' },
+  badge: { fontSize: 12, fontWeight: '600' },
+  body: { fontSize: 14, fontWeight: '400' },
+  bodyStrong: { fontSize: 14, fontWeight: '500' },
+  label: { fontSize: 12, fontWeight: '400' },
+  screenTitle: { fontSize: 17, fontWeight: '600' },
+  screenTitleLight: { fontSize: 17, fontWeight: '400' },
+} as const;

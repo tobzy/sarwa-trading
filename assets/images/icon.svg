@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- The source of the app icon: a rising price line that ends in a dot, like the chart on the stock page. -->
+  <!-- The PNG files in this folder are drawn from this mark. Colors: brandPrimary and chartLineOnBrand. -->
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7FD6A0" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#7FD6A0" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="#09321F"/>
+  <g transform="translate(512 512) scale(0.96) translate(-532 -508)">
+    <path d="M232 684 L404 528 L524 612 L776 360 L776 800 L232 800 Z" fill="url(#fade)"/>
+    <path d="M232 684 L404 528 L524 612 L776 360" fill="none" stroke="#7FD6A0" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="776" cy="360" r="74" fill="#FFFFFF" stroke="#09321F" stroke-width="22"/>
+  </g>
+</svg>
