@@ -6,7 +6,7 @@ The companies and their logos are real. The prices and figures are simulated by 
 
 <img src="docs/demo.gif" width="270" alt="Screen recording of the app: prices tick on the stock list, then Apple, Microsoft and NVIDIA are opened and starred. NVIDIA's chart is dragged and its range changed, the page scrolls and the name slides into the top bar, and the watchlist shows the three stocks" />
 
-One unbroken 28-second take on an iPhone. [The same recording as a video](docs/demo.mp4) is sharper and can be paused.
+One unbroken 28-second take on an iPhone. [Download it as a sharper video](docs/demo.mp4?raw=true) (1 MB).
 
 | Stocks | Stock detail | Watchlist |
 |---|---|---|
