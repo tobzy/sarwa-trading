@@ -4,6 +4,10 @@ A small trading app built with Expo and React Native. Stock prices update live o
 
 The companies and their logos are real. The prices and figures are simulated by a small server in this repo.
 
+<img src="docs/demo.gif" width="270" alt="Screen recording of the app: prices tick on the stock list, then Apple, Microsoft and NVIDIA are opened and starred. NVIDIA's chart is dragged and its range changed, the page scrolls and the name slides into the top bar, and the watchlist shows the three stocks" />
+
+One unbroken 28-second take on an iPhone. [The same recording as a video](docs/demo.mp4) is sharper and can be paused.
+
 | Stocks | Stock detail | Watchlist |
 |---|---|---|
 | <img src="docs/screenshots/stock-list.png" width="240" alt="List of stocks with mini charts, live prices and daily change" /> | <img src="docs/screenshots/stock-detail.png" width="240" alt="Alphabet's live price, 1-day chart, returns and price ranges" /> | <img src="docs/screenshots/watchlist.png" width="240" alt="Grid of five starred stocks" /> |

@@ -400,3 +400,23 @@ The agent's first version of the second fix only returned to the latest price fr
 - With the old address switched off: in a browser, the list goes live and a stock page loads its chart and details.
 - On an Android phone, by the developer in Expo Go: "App works fine there." The README no longer says Android is untested.
 - Not checked: the new name on a phone.
+
+### Step 16: Screen recording
+
+**Prompts:** "Recording is in my downloads folder. Review. And add it to my Readme". Then, with a second recording: "Is this one better? I re-recorded another one. Choose which you prefer"
+
+**Decisions:**
+
+| Decision | Reason |
+|---|---|
+| The second recording is the one in the README | It runs 28 seconds against 54. It stars three stocks, so the watchlist shows a real grid. It opens a falling stock, so the red state appears beside the green one. The first had one starred stock and a longer look at the chart and details. |
+| The whole take is used, with no cuts | It starts on the stock list and ends on a finished screen. One unbroken take shows prices changing at their real speed. |
+| The README shows an animated image, with a link to a video file | GitHub removes a video tag that points at a file in the repo. This was checked with GitHub's own markdown renderer before choosing. |
+| 360 pixels wide at 15 frames a second, 4.1 MB | Small text stays readable. It is shown 270 wide, so it stays sharp on dense screens. |
+| The video file is 604 pixels wide, 1.0 MB, with no sound | The recording was silent, and the smaller size keeps the repo light |
+
+**Checked, for both recordings:**
+
+- Watched one frame for each second, and the first and last seconds more closely. No notifications, names, addresses or Expo Go screens. The status bar shows only the time, silent mode, signal and battery.
+- The sound track is silent and was removed. The video was remade without the details the phone stores in the file, such as when it was recorded.
+- Not checked: how the README looks on GitHub. That needs a push.
